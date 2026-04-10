@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">202604102</string>
+    <string-array name="list">
+        <item>월요일</item>
+        <item>화요일</item>
+        <item>수요일</item>
+    </string-array>
+    <!--String [] list = {"월요일", "화요일", "수요일};-->
+</resources>
