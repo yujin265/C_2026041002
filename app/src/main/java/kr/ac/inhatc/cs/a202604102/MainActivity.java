@@ -150,7 +150,7 @@ public class MainActivity extends AppCompatActivity {
         button4.setOnClickListener(new View.OnClickListener() {
             @Override
             public void onClick(View v) {
-                selectedList.clear();
+
                 AlertDialog.Builder builder = new AlertDialog.Builder(MainActivity.this);
                 builder.setTitle("하나만 선택하세요");
                 // 목록을 가져와서, 가졍ㄴ 목록을 대화상자에 붙여야 한다.
